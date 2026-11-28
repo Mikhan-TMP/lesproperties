@@ -12,7 +12,7 @@ export interface Property {
   currency: "PHP";
   rentalPeriod?: "monthly" | "weekly" | "daily";
   location: { address?: string; city: string; province?: string; region?: string };
-  specifications: { bedrooms?: number; bathrooms?: number; floorArea?: number; lotArea?: number; parkingSpaces?: number };
+  specifications: { bedrooms?: any; bathrooms?: number; floorArea?: number; lotArea?: number; parkingSpaces?: number };
   amenities: string[];
   images: string[];
   coverImage: string;
