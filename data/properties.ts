@@ -1,7 +1,7 @@
 import type { Property } from "@/types/property";
 
-// Public assets use folders per listing, e.g. public/listing1/picture1.jfif.
-const photo = (listingFolder: string, picture: string) => `/${listingFolder}/${picture}.jfif`;
+// Public assets use folders per listing, e.g. public/listing1/picture1.jpg.
+const photo = (listingFolder: string, picture: string) => `/${listingFolder}/${picture}.jpg`;
 
 export const properties: Property[] = [
   { 
