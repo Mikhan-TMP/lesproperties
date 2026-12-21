@@ -81,7 +81,7 @@ export default function ContactPage() {
                       : undefined
                   }
                 >
-                  {way.value} ↗
+                  {way.value} 
                 </a>
               </div>
             ))}

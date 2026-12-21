@@ -46,7 +46,7 @@ export default function AboutPage() {
             </div>
 
             <Link className="text-link" href="/contact">
-              Get in touch with Bea <span>↗</span>
+              Get in touch with Bea <span></span>
             </Link>
           </div>
 
@@ -91,7 +91,7 @@ export default function AboutPage() {
         <h2>Tell Bea what you’re looking for.</h2>
 
         <Link className="button-light" href="/contact">
-          Say hello <span>↗</span>
+          Say hello <span></span>
         </Link>
       </section>
     </>
